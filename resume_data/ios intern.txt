@@ -1,0 +1,49 @@
+ Pritpal Singh
+Linkedin: https://www.linkedin.com/in/Pritpal-singh01                                                              Email: ---singhprit061203@gmail.com
+Github:	https://github.com/Pritpal01                                                                             Mobile:  +91-6005717733
+SKILLS SUMMARY
+•	Languages:	HTML, CSS, JavaScript, TypeScript, C++, Python
+•	Frameworks:	React.js, Tailwind CSS, Bootstrap, React Router DOM, Chart.js, Swiper.js, Framer Motion
+•	Tools/Platforms:	Git, GitHub, Netlify, Vercel, VS Code, PyTorch
+•	Soft Skills:	UI/UX Understanding, Responsive Design, Problem Solving, Team Collaboration, Debugging 
+   PROJECTS
+SkillHire – Job Board with Smart Filters & Bookmarking:                          Mar 2024 - June 2024
+         Languages used --- React.js, Tailwind CSS, Context API, LocalStorage, Mock API
+•	Created a job board with dynamic filters by location, role, and experience.
+•	Implemented bookmarking using localStorage with global state via Context API.
+•	Designed a clean, responsive UI and deployed via Vercel. 
+QuickCart – E-Commerce Interface with Cart Logic:                                                Oct 2024 - Feb 2025
+       Technologies used --- React.js, Tailwind CSS, useReducer, Fake Store API 
+•	Developed product listing, category filtering, and shopping cart with useReducer. 
+•	Integrated Fake Store API for real-time product data. 
+•	Ensured mobile-friendly layout and smooth user interactions.  
+
+Devfolio – Developer Portfolio Generator:                                                                               Aug 2023 - Oct 2023
+   Languages used --- React.js, Tailwind CSS, React Hook Form
+•	Created a dynamic form-based tool to generate developer portfolios.
+•	Enabled real-time preview updates with form validation.
+•	Packaged output as exportable static site layout.
+CourseHub – Multi-Page Course Browsing Platform:                                                        Jan 2023 – Mar 2023
+	Languages used --- React.js, React Router DOM, CSS Modules, Swiper.js
+•	Developed a education platform featuring course browsing, instructor profiles, and detailed course views.
+•	Integrated Swiper.js for smooth, responsive carousels and ensured intuitive navigation across routes using React Router.
+•	Simulating the experience of real course platforms.
+ACHIEVEMENTS
+•	Coding Problem Solved                                                                                                        Since Jan 2024 – present  
+Around 150+ coding problems were solved on platform LeetCode.
+•	Secured 9th position in Hackathon                                                                                                                 Oct 2023
+Participated and ranked 9th position in the Hackathon organized by IIT DELHI.
+
+COURSES AND TRAINING
+•	Web Development Bootcamp| Udemy                                                                                                               Jan 2024 - Feb 2024
+•	Data Structures and Algorithm | Geeks for Geeks                                                                     May 2023 - June 2023
+
+EDUCATION
+Lovely Professional University	Punjab, India
+Bachelor of Technology - Computer Science and Engineering; CGPA: 7.83                                   August 2021 – July2025
+Favorite Courses: Object Oriented Programming, C++, Data Structures, Analysis Of Algorithms, 
+Army Public School, Sagar                                                                                                            Sagar, Madhya Pradesh 
+ Percentage: 95.6%	   June 2020 - March 2021
+Army Public School, Udhampur                                                                                  Udhampur, Jammu and Kashmir
+Percentage: 84.4%                                                                                                                                  June 2018 - March 2019
+

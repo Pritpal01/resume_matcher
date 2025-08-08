@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>AI Resume Matcher</title>
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>🚀 AI Resume Matcher</h1>
+
+    <form id="upload-form">
+      <label for="resume">📄 Upload Resume (.txt)</label>
+      <input type="file" name="resume" id="resume" accept=".txt" required>
+
+      <label for="job_desc">📝 Job Description</label>
+      <textarea name="job_desc" id="job_desc" rows="4" placeholder="Write short job context or goals" required></textarea>
+
+      <label for="username">👤 Your Name</label>
+      <input type="text" name="username" id="username" placeholder="guest">
+
+      <label for="mandatory_skills">📌 Mandatory Skills (comma-separated)</label>
+      <input type="text" name="mandatory_skills" placeholder="python, react, sql">
+
+      <label for="optional_skills">🌟 Optional Skills (comma-separated)</label>
+      <input type="text" name="optional_skills" placeholder="docker, tailwind, git">
+
+      <label for="min_10th">📊 Minimum 10th Percentage</label>
+      <input type="number" name="min_10th" value="80">
+
+      <label for="min_12th">📊 Minimum 12th Percentage</label>
+      <input type="number" name="min_12th" value="80">
+
+      <label><input type="checkbox" name="require_certificate" checked> Require Certificate</label>
+
+      <button type="submit">Match Now</button>
+    </form>
+
+    <div id="result" class="result-block"></div>
+  </div>
+
+  <script src="/static/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,7 @@
+fastapi
+uvicorn
+pymongo
+python-multipart
+sentence-transformers
+gradio
+jinja2
